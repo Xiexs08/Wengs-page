@@ -1,0 +1,106 @@
+site_name: Wengs Page
+site_url: https://xiexs08.github.io/Wengs-page/
+site_description: 生动地展现我的世界
+site_author: Xiexs08
+repo_url: https://github.com/Xiexs08/Wengs-page
+repo_name: Xiexs08/Wengs-page
+edit_uri: edit/main/docs/
+copyright: Copyright &copy; 2026 Xiexs08
+
+theme:
+  name: material
+  language: zh
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
+  font:
+    text: false
+    code: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.tracking
+    - navigation.footer
+    - navigation.path
+    - search.suggest
+    - search.highlight
+    - search.share
+    - toc.follow
+    - content.code.copy
+    - content.tooltips
+    - content.action.edit
+    - content.action.view
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Xiexs08
+      name: Xiexs08 on GitHub
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra_javascript:
+  - assets/javascripts/comments.js
+  - assets/javascripts/stats.js
+
+plugins:
+  - search:
+      lang: zh
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - 首页: index.md
+  - ZJU相关:
+      - 概览: zju/index.md
+      - 数字音视频基础与制作: zju/digital-audio-video.md
+      - 课程笔记模板: zju/course-notes.md
+  - 思想认知汇编:
+      - 概览: thought/index.md
+      - 长期主义：把目光放远，把脚步放近: thought/long-termism.md
+  - 常用文案汇总:
+      - 概览: copywriting/index.md
+      - 日常文案模板: copywriting/templates.md
+  - 游戏:
+      - 概览: games/index.md
+      - 游戏记录与清单: games/game-log.md
+  - 生活经验:
+      - 概览: life/index.md
+      - 校园生活清单: life/campus-life.md

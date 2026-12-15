@@ -1,0 +1,394 @@
+/* ==========================================================================
+   Wengs Page 视觉样式
+   在 Material for MkDocs 默认主题上做轻量定制，保持内容优先。
+   ========================================================================== */
+
+:root {
+  --weng-blue: #4054c7;
+  --weng-blue-dark: #2b3a99;
+  --weng-cyan: #32a8dd;
+  --weng-muted: #6b7280;
+  --weng-border: rgba(64, 84, 199, 0.14);
+}
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #4054c7;
+  --md-primary-fg-color--light: #5b6ee1;
+  --md-primary-fg-color--dark: #2e3f9e;
+  --md-accent-fg-color: #2f9fd6;
+  --md-typeset-a-color: #4054c7;
+}
+
+[data-md-color-scheme="slate"] {
+  --weng-blue: #9bacff;
+  --weng-muted: #9aa6bd;
+  --weng-border: rgba(155, 172, 255, 0.16);
+  --md-typeset-a-color: #9bacff;
+}
+
+/* 基础排版 */
+.md-grid {
+  max-width: 78rem;
+}
+
+.md-typeset {
+  font-size: 0.82rem;
+  line-height: 1.85;
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.md-typeset h2 {
+  margin-top: 2.2rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--weng-border);
+  font-weight: 650;
+}
+
+.md-typeset h3 {
+  margin-top: 1.7rem;
+  font-weight: 650;
+}
+
+.md-typeset blockquote {
+  margin-left: 0;
+  padding: 0.3rem 1rem;
+  border-left: 3px solid var(--weng-blue);
+  border-radius: 0 10px 10px 0;
+  background: rgba(64, 84, 199, 0.045);
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset table:not([class]) {
+  border-radius: 10px;
+  box-shadow: 0 0 0 1px var(--weng-border);
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  background: rgba(64, 84, 199, 0.07);
+  font-weight: 650;
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 10px;
+  font-size: 0.8rem;
+}
+
+.md-typeset .admonition-title,
+.md-typeset summary {
+  font-weight: 650;
+}
+
+.md-typeset hr {
+  height: 1px;
+  border: 0;
+  background: linear-gradient(90deg, var(--weng-border), transparent);
+}
+
+/* 顶栏与栏目导航 */
+.md-header {
+  background: linear-gradient(110deg, #2f3f9a 0%, #4054c7 54%, #4b62da 100%);
+  box-shadow: 0 2px 12px rgba(20, 30, 80, 0.18);
+}
+
+.md-tabs {
+  background: linear-gradient(110deg, #28378f 0%, #3b4fbc 54%, #465dd1 100%);
+}
+
+.md-tabs__link {
+  font-weight: 600;
+  opacity: 0.82;
+}
+
+.md-tabs__link--active,
+.md-tabs__link:is(:hover, :focus) {
+  opacity: 1;
+}
+
+.md-search__form {
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.md-search__input::placeholder {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.md-nav__title {
+  font-weight: 700;
+  color: var(--md-default-fg-color);
+}
+
+.md-nav__link--active {
+  font-weight: 650;
+}
+
+/* 首页 Hero */
+.weng-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin: 0.5rem 0 1.6rem;
+  padding: clamp(1.5rem, 4vw, 2.7rem);
+  border-radius: 22px;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 88% 8%, rgba(125, 211, 252, 0.42), transparent 30%),
+    radial-gradient(circle at 8% 100%, rgba(165, 180, 252, 0.28), transparent 36%),
+    linear-gradient(135deg, #26357f 0%, #3d52c0 55%, #4f6be2 100%);
+  box-shadow: 0 18px 42px rgba(43, 58, 153, 0.24);
+}
+
+.weng-hero::after {
+  content: "";
+  position: absolute;
+  right: -3.5rem;
+  bottom: -5.5rem;
+  z-index: -1;
+  width: 16rem;
+  height: 16rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2.5rem rgba(255, 255, 255, 0.035), 0 0 0 5rem rgba(255, 255, 255, 0.025);
+}
+
+.weng-hero__eyebrow {
+  margin-bottom: 0.8rem;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.md-typeset .weng-hero h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #ffffff;
+  font-size: clamp(1.45rem, 3vw, 2.15rem);
+  font-weight: 750;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+
+.weng-hero p {
+  max-width: 38rem;
+  margin: 0.8rem 0 1.3rem;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 0.84rem;
+  line-height: 1.85;
+}
+
+.weng-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.md-typeset .weng-hero .md-button {
+  border-color: rgba(255, 255, 255, 0.55);
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-weight: 600;
+  transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.md-typeset .weng-hero .md-button--primary {
+  border-color: #ffffff;
+  background-color: #ffffff;
+  color: #26357f;
+}
+
+.md-typeset .weng-hero .md-button:is(:hover, :focus) {
+  border-color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.md-typeset .weng-hero .md-button--primary:is(:hover, :focus) {
+  background-color: #eef2ff;
+  color: #26357f;
+}
+
+/* 站点统计 */
+.weng-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: 1.2rem 0 2rem;
+}
+
+.weng-stat {
+  padding: 0.85rem 0.9rem 0.75rem;
+  border: 1px solid var(--weng-border);
+  border-radius: 14px;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 6px 18px rgba(31, 41, 55, 0.045);
+  text-align: center;
+}
+
+.weng-stat__value {
+  display: block;
+  color: var(--weng-blue);
+  font-size: 1.45rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+.weng-stat__label {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--weng-muted);
+  font-size: 0.7rem;
+}
+
+/* 栏目卡片 */
+.weng-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr));
+  gap: 0.9rem;
+  margin: 1.1rem 0 1.8rem;
+}
+
+.md-typeset .weng-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1.05rem 1.05rem 0.9rem;
+  border: 1px solid var(--weng-border);
+  border-radius: 16px;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 6px 20px rgba(31, 41, 55, 0.045);
+  color: var(--md-default-fg-color);
+  text-decoration: none;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.md-typeset .weng-card:is(:hover, :focus-visible) {
+  border-color: rgba(64, 84, 199, 0.38);
+  box-shadow: 0 14px 30px rgba(31, 41, 55, 0.13);
+  transform: translateY(-3px);
+}
+
+.weng-card__icon {
+  display: grid;
+  place-items: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: 10px;
+  background: rgba(64, 84, 199, 0.1);
+  color: var(--weng-blue);
+  font-size: 0.62rem;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+}
+
+[data-md-color-scheme="slate"] .weng-card__icon {
+  background: rgba(155, 172, 255, 0.14);
+}
+
+.md-typeset .weng-card h3 {
+  margin: 0.15rem 0 0;
+  color: var(--md-default-fg-color);
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.md-typeset .weng-card p {
+  margin: 0;
+  color: var(--weng-muted);
+  font-size: 0.76rem;
+  line-height: 1.65;
+}
+
+.weng-card__more {
+  margin-top: auto;
+  padding-top: 0.25rem;
+  color: var(--weng-blue);
+  font-size: 0.7rem;
+  font-weight: 650;
+}
+
+/* 栏目页导语 */
+.weng-page-lead {
+  margin: 0 0 1.5rem;
+  padding: 0.9rem 1.05rem;
+  border-left: 4px solid var(--weng-blue);
+  border-radius: 0 12px 12px 0;
+  background: linear-gradient(90deg, rgba(64, 84, 199, 0.09), rgba(64, 84, 199, 0));
+  font-size: 0.82rem;
+  line-height: 1.8;
+}
+
+/* 评论与讨论 */
+.weng-comments {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--weng-border);
+}
+
+.weng-comments__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.md-typeset .weng-comments__title {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.2rem;
+}
+
+.weng-comments__meta {
+  color: var(--weng-muted);
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.weng-comments__hint {
+  margin: 0.35rem 0 0.9rem;
+  color: var(--weng-muted);
+  font-size: 0.76rem;
+}
+
+.weng-comments__setup {
+  padding: 0.9rem 1rem;
+  border: 1px dashed rgba(64, 84, 199, 0.35);
+  border-radius: 12px;
+  background: rgba(64, 84, 199, 0.04);
+  color: var(--weng-muted);
+  font-size: 0.78rem;
+  line-height: 1.75;
+}
+
+.weng-comments__mount iframe {
+  width: 100%;
+}
+
+/* 移动端调整 */
+@media screen and (max-width: 44.9375em) {
+  .weng-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .weng-hero {
+    border-radius: 18px;
+  }
+
+  .md-typeset .weng-hero .md-button {
+    width: 100%;
+    text-align: center;
+  }
+}

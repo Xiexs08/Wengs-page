@@ -1,0 +1,16 @@
+# build output
+site/
+
+# local preview / dependency caches
+.cache/
+.venv/
+.python-packages/
+.tmp/
+__pycache__/
+
+# editor / system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
